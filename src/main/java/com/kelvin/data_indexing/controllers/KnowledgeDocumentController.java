@@ -1,7 +1,7 @@
 package com.kelvin.data_indexing.controllers;
 
 import com.kelvin.data_indexing.entities.dtos.CreateKnowledgeDocumentResponse;
-import com.kelvin.data_indexing.entities.dtos.CreateKnownledgeDocumentRequest;
+import com.kelvin.data_indexing.entities.dtos.CreateKnowledgeDocumentRequest;
 import com.kelvin.data_indexing.services.KnowledgeDocumentService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
@@ -21,7 +21,7 @@ public class KnowledgeDocumentController {
     @PostMapping
 
     public ResponseEntity<CreateKnowledgeDocumentResponse> createDocuemnt(
-            @RequestBody CreateKnownledgeDocumentRequest knownledgeDocumentRequest
+            @RequestBody CreateKnowledgeDocumentRequest knownledgeDocumentRequest
             ){
         var results= knowledgeDocumentService.createKnowledgeDocument(knownledgeDocumentRequest);
 
